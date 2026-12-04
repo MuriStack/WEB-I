@@ -57,4 +57,13 @@ function proximo_estado() {
     acender(estado);
 }
 
+function apagar_luzes() {
+    for (let i = 0; i < luzes.length; i++) {
+        luzes[i].style.backgroundColor = "#344451";
+    }
+
+    mensagem.textContent = "DESLIGADO";
+    mensagem.style.color = "#e2eaf0";
+}
+
 acender(estado);
