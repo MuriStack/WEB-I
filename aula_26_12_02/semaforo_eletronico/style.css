@@ -73,6 +73,17 @@ button {
     transition: 0.25s ease;
 }
 
+.botao-apagar {
+    grid-column: span 2;
+    background-color: #8f3434;
+    border-color: #a94444;
+}
+
+.botao-apagar:hover {
+    background-color: #c03939;
+    border-color: #c03939;
+}
+
 button:hover {
     background: #27a99b;
     border-color: #27a99b;
