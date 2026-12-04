@@ -9,24 +9,24 @@
         <div class="placar">
 
             <div class="equipe">
-                <h2>Equipe A</h2>
+                <h2 id="nomeA">Equipe A</h2>
                 <p class="pontuacao" id="pontosA">0</p>
 
-                <button class="remover" id="diminuirA">-</button>
-                <button class="adicionar" id="aumentarA">+</button>
+                <button onclick="diminuir_pontos('A')" class="remover" id="diminuirA">-</button>
+                <button onclick="aumentar_pontos('A')" class="adicionar" id="aumentarA">+</button>
             </div>
 
             <div class="equipe">
-                <h2>Equipe B</h2>
+                <h2 id="nomeB">Equipe B</h2>
                 <p class="pontuacao" id="pontosB">0</p>
 
-                <button class="remover" id="diminuirB">-</button>
-                <button class="adicionar" id="aumentarB">+</button>
+                <button onclick="diminuir_pontos('B')" class="remover" id="diminuirB">-</button>
+                <button onclick="aumentar_pontos('B')" class="adicionar" id="aumentarB">+</button>
             </div>
 
             <div class="resultado">
                 <p id="mensagem">Empate!</p>
-                <button id="zerar">Zerar placar</button>
+                <button onclick="zerar_placar()" id="zerar">Zerar placar</button>
             </div>
 
         </div>
