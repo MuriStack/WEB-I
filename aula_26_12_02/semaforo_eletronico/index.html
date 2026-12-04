@@ -1,35 +1,35 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <title>Semáforo Eletrônico</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-</head>
-<body>
+    <head>
+        <title>Semáforo Eletrônico</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
 
-    <div class="container">
+        <div class="container">
 
-        <h1>Semáforo Eletrônico</h1>
+            <h1>Semáforo Eletrônico</h1>
 
-        <div class="semaforo">
-            <div class="luz"></div>
-            <div class="luz"></div>
-            <div class="luz"></div>
+            <div class="semaforo">
+                <div class="luz"></div>
+                <div class="luz"></div>
+                <div class="luz"></div>
+            </div>
+
+            <div class="controles">
+                <button onclick="vermelho()">Vermelho</button>
+                <button onclick="amarelo()">Amarelo</button>
+                <button onclick="verde()">Verde</button>
+                <button onclick="proximo_estado()">Próximo estado</button>
+                <button onclick="apagar_luzes()" class="botao-apagar">
+                    Apagar todas as luzes
+                </button>
+            </div>
+
+            <h2 id="mensagem">PARE</h2>
+
         </div>
 
-        <div class="controles">
-            <button onclick="vermelho()">Vermelho</button>
-            <button onclick="amarelo()">Amarelo</button>
-            <button onclick="verde()">Verde</button>
-            <button onclick="proximo_estado()">Próximo estado</button>
-            <button onclick="apagar_luzes()" class="botao-apagar">
-                Apagar todas as luzes
-            </button>
-        </div>
-
-        <h2 id="mensagem">PARE</h2>
-
-    </div>
-
-</body>
+    </body>
 </html>
