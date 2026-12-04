@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Galeria de imagens interativa</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <div class="galeria">
+
+            <h1>Galeria de Motos</h1>
+
+            <img id="imagem" src="img/classica.jpeg" alt="Motocicleta clássica">
+
+            <p id="legenda">Moto Clássica</p>
+
+            <div class="navegacao">
+                <button onclick="imagem_anterior()">Anterior</button>
+                <button onclick="proxima_imagem()">Próxima</button>
+            </div>
+
+            <div class="tamanho">
+                <button onclick="diminuir_largura()">Diminuir</button>
+                <button onclick="aumentar_largura()">Aumentar</button>
+            </div>
+
+            <button onclick="restaurar()">Restaurar</button>
+
+        </div>
+    </body>
+</html>
