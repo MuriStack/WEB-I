@@ -60,13 +60,23 @@ function zerar_placar(){
 }
 
 function atualizar_mensagem(){
-    if (pontosA === pontosB){
-    mensagem.textContent = "Empate!";
+
+    if (pontosA === pontosB) {
+        mensagem.textContent = "Empate!";
+
+        elementoPontosA.style.color = "white";
+        elementoPontosB.style.color = "white";
     }
-    else if (pontosA > pontosB){
+    else if (pontosA > pontosB) {
         mensagem.textContent = "Equipe A está ganhando";
+
+        elementoPontosA.style.color = "#2ecc71";
+        elementoPontosB.style.color = "#e74c3c";
     }
-    else{
+    else {
         mensagem.textContent = "Equipe B está ganhando";
+
+        elementoPontosA.style.color = "#e74c3c";
+        elementoPontosB.style.color = "#2ecc71";
     }
 }
