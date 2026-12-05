@@ -1,10 +1,17 @@
 const imagem = document.querySelector("#imagem");
 const legenda = document.querySelector("#legenda");
+const indicador = document.querySelector("#indicador");
+
+const imagens = [
+    "img/classica.jpeg",
+    "img/cruiser_classica.jpeg",
+    "img/esportiva.jpeg"
+];
 
 let larguraInicial = 600;
 let larguraAtual = larguraInicial;
 
-function imagem_anterior(){
+function imagem_anterior() {
     let caminho = imagem.getAttribute("src");
 
     if (caminho === "img/classica.jpeg") {
@@ -19,9 +26,11 @@ function imagem_anterior(){
         imagem.setAttribute("src", "img/cruiser_classica.jpeg");
         legenda.textContent = "Cruiser Clássica";
     }
+
+    indicador.textContent = "Imagem " + (imagens.indexOf(imagem.getAttribute("src")) + 1) + " de 3";
 }
 
-function proxima_imagem(){
+function proxima_imagem() {
     let caminho = imagem.getAttribute("src");
 
     if (caminho === "img/classica.jpeg") {
@@ -36,6 +45,8 @@ function proxima_imagem(){
         imagem.setAttribute("src", "img/classica.jpeg");
         legenda.textContent = "Moto Clássica";
     }
+
+    indicador.textContent = "Imagem " + (imagens.indexOf(imagem.getAttribute("src")) + 1) + " de 3";
 }
 
 function aumentar_largura() {
@@ -50,11 +61,12 @@ function diminuir_largura() {
     }
 }
 
-function restaurar(){
+function restaurar() {
     larguraAtual = larguraInicial;
 
     imagem.style.width = larguraInicial + "px";
 
     imagem.setAttribute("src", "img/classica.jpeg");
     legenda.textContent = "Moto Clássica";
+    indicador.textContent = "Imagem 1 de 3";
 }
