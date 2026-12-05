@@ -1,236 +1,55 @@
 # Desenvolvimento Web I 🌐
 
-Repositório destinado ao armazenamento dos códigos desenvolvidos durante as aulas de Desenvolvimento Web I 💻
+Repositório de registro dos estudos e projetos desenvolvidos durante a disciplina de **Desenvolvimento Web I**, no curso Técnico Integrado em Informática do **IFCE — Campus Maranguape**.
 
-## Autor
-* **Murilo Maciel Belizário**
+A disciplina foi concluída, e este repositório permanece como referência do conteúdo estudado e do projeto final.
 
-Contém exercícios, exemplos e práticas voltadas ao estudo de <b>HTML, CSS, JAVASCRIPT,</b> estruturação de páginas, estilização e outros conceitos fundamentais do desenvolvimento web 🚀
+## 📚 Conteúdos estudados
 
----
+Durante a disciplina, foram trabalhados fundamentos do desenvolvimento web, incluindo:
 
-## Atividades 📚
+- **HTML5:** estruturação de páginas e organização de conteúdo.
+- **CSS3:** estilização, layouts e apresentação visual.
+- **JavaScript:** lógica, manipulação do DOM e interatividade.
+- **Desenvolvimento de interfaces:** criação de páginas e funcionalidades para aplicações web.
 
-<details>
-<summary><b>Atividade 1</b></summary>
+## 🎭 Projeto final — Teatro Aurora
 
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-1)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-1/)
+[![Repositório Teatro Aurora](https://img.shields.io/badge/GitHub-Teatro_Aurora-181717?style=for-the-badge&logo=github)](https://github.com/MuriStack/Teatro_Aurora)
 
-</details>
+O **Teatro Aurora** é um sistema web de visualização e reserva simulada de assentos, inspirado na arquitetura dos teatros clássicos europeus.
 
-<details>
-<summary><b>Atividade 2</b></summary>
+A aplicação foi desenvolvida como projeto final da disciplina, colocando em prática os conhecimentos de HTML, CSS e JavaScript.
 
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-2)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-2/)
+**Principais objetivos do projeto:**
+- Apresentar visualmente os setores e assentos de um teatro.
+- Permitir a seleção e a desmarcação de lugares.
+- Identificar assentos disponíveis, ocupados e selecionados.
+- Construir uma interface interativa com identidade visual própria.
 
-</details>
+### Equipe
 
-<details>
-<summary><b>Atividade 3</b></summary>
+| Integrante | Responsabilidade |
+|---|---|
+| [Murilo Belizário](https://github.com/MuriStack) | CSS e estilização |
+| [Miguel Ávila](https://github.com/MiguelStack) | HTML e estruturação |
+| [Francisco Wilson](https://github.com/WilsonStack) | Documentação, planejamento, organização e testes |
+| [Caio Salgado](https://github.com/CaioStack) | JavaScript e funcionalidades |
 
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-3)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-3/)
+## 🛠️ Tecnologias
 
-</details>
+- HTML5
+- CSS3
+- JavaScript
 
-<details>
-<summary><b>Atividade 4</b></summary>
+## 🎓 Informações da disciplina
 
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-4)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-4/)
-
-</details>
-
-<details>
-<summary><b>Atividade 5</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-5)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-5/)
-
-</details>
-
-<details>
-<summary><b>Atividade 6</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-6)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-6/)
-
-</details>
-
-<details>
-<summary><b>Atividade 7</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-7)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-7/)
-
-</details>
-
-<details>
-<summary><b>Atividade 8</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-8)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-8/)
-
-</details>
-
-<details>
-<summary><b>Atividade 9</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-9)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-9/)
-
-</details>
-
-<details>
-<summary><b>Atividade 10</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-10)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-10/)
-
-</details>
-
-<details>
-<summary><b>Atividade 11</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-11)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-11/)
-
-</details>
-
-<details>
-<summary><b>Atividade 12</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-12)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-12/)
-
-</details>
-
-<details>
-<summary><b>Atividade 13</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-13)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-13/)
-
-</details>
-
-<details>
-<summary><b>Atividade 14</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Atividade-14)
-* [🌐 GitHub Pages](https://muristack.github.io/Atividade-14/)
-
-</details>
+- **Instituição:** Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE)
+- **Campus:** Maranguape
+- **Disciplina:** Desenvolvimento Web I
+- **Professor:** Thomaz Maia de Almeida
+- **Status:** Concluída
 
 ---
 
-## Projetos 🚀
-
-<details>
-<summary><b>Projeto 1</b></summary>
-
-* [🔗 Repositório do Projeto](https://github.com/MuriStack/Apresentacao_Pessoal)
-* [🌐 GitHub Pages](https://muristack.github.io/Apresentacao_Pessoal/)
-
-</details>
-
-<details>
-<summary><b>Projeto 2</b></summary>
-
-* [🔗 Repositório do Projeto](https://github.com/MuriStack/Portfolio_Imagens)
-* [🌐 GitHub Pages](https://muristack.github.io/Portfolio_Imagens/)
-
-</details>
-
-<details>
-<summary><b>Projeto 3</b></summary>
-
-* [🔗 Repositório do Projeto](https://github.com/MuriStack/Pagina_Receitas)
-* [🌐 GitHub Pages](https://muristack.github.io/Pagina_Receitas/)
-
-</details>
-
-<details>
-<summary><b>Projeto 4</b></summary>
-
-* [🔗 Repositório do Projeto](https://github.com/MuriStack/Site_Pessoal)
-* [🌐 GitHub Pages](https://muristack.github.io/Site_Pessoal/)
-
-</details>
-
-<details>
-<summary><b>Projeto 5</b></summary>
-
-* [🔗 Repositório do Projeto](https://github.com/MuriStack/Tabela_Notas)
-* [🌐 GitHub Pages](https://muristack.github.io/Tabela_Notas/)
-
-</details>
-
-<details>
-<summary><b>Projeto 6</b></summary>
-
-* [🔗 Repositório do Projeto](https://github.com/MuriStack/Roteiro_Viagens)
-* [🌐 GitHub Pages](https://muristack.github.io/Roteiro_Viagens/)
-
-</details>
-
-<details>
-<summary><b>Projeto 7</b></summary>
-
-* [🔗 Repositório do Projeto](https://github.com/MuriStack/Cadastro_Usuario)
-* [🌐 GitHub Pages](https://muristack.github.io/Cadastro_Usuario/)
-
-</details>
-
----
-
-## Extras 🛠️
-
-<details>
-<summary><b>Oficina de Tecnologia</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Oficina_tecnologia)
-* [🌐 GitHub Pages](https://muristack.github.io/Oficina_tecnologia/)
-
-</details>
-
-<details>
-<summary><b>Nível de Cabeçalho</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/nivel_cabecalho)
-* [🌐 GitHub Pages](https://muristack.github.io/nivel_cabecalho/)
-
-</details>
-
-<details>
-<summary><b>Lista de Jogos</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Lista_Jogos)
-* [🌐 GitHub Pages](https://muristack.github.io/Lista_Jogos/)
-
-</details>
-
-<details>
-<summary><b>Inserção de imagens</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Web_Images)
-* [🌐 GitHub Pages](https://muristack.github.io/Web_Images/)
-
-</details>
-
-<details>
-<summary><b>Formulário de Cadastro</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/form_cadastro)
-* [🌐 GitHub Pages](https://muristack.github.io/form_cadastro/)
-
-</details>
-
-<details>
-<summary><b>Formulário de Viagem</b></summary>
-
-* [🔗 Repositório da Atividade](https://github.com/MuriStack/Formulario_Viagem)
-* [🌐 GitHub Pages](https://muristack.github.io/Formulario_Viagem/)
-
-</details>
+*Repositório referente aos estudos e atividades desenvolvidos ao longo da disciplina de Desenvolvimento Web I.*
