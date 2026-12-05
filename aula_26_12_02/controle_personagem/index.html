@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Controle de Personagem</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+
+        <div class="container">
+
+            <h1>Controle de Personagem</h1>
+            <p class="descricao">Utilize os controles para movimentar o personagem.</p>
+
+            <div class="cenario">
+                <div id="personagem"></div>
+            </div>
+
+            <div class="controles">
+                <button onclick="mover_cima()">Cima</button>
+                <button onclick="mover_esquerda()">Esquerda</button>
+                <button onclick="mover_direita()">Direita</button>
+                <button onclick="mover_baixo()">Baixo</button>
+            </div>
+
+            <button class="reiniciar" onclick="reiniciar()">Reiniciar</button>
+
+        </div>
+
+    </body>
+</html>
