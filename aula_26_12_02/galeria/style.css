@@ -53,6 +53,14 @@ h1 {
     letter-spacing: 1px;
 }
 
+#indicador {
+    color: #f28c28;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
 .navegacao,
 .tamanho {
     display: flex;
