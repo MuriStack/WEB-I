@@ -27,14 +27,48 @@ A aplicação foi desenvolvida como projeto final da disciplina, colocando em pr
 - Identificar assentos disponíveis, ocupados e selecionados.
 - Construir uma interface interativa com identidade visual própria.
 
-### Equipe
+## 👥 Equipe
 
-| Integrante | Responsabilidade |
-|---|---|
-| [Murilo Belizário](https://github.com/MuriStack) | CSS e estilização |
-| [Miguel Ávila](https://github.com/MiguelStack) | HTML e estruturação |
-| [Francisco Wilson](https://github.com/WilsonStack) | Documentação, planejamento, organização e testes |
-| [Caio Salgado](https://github.com/CaioStack) | JavaScript e funcionalidades |
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/MuriStack">
+        <img src="https://github.com/MuriStack.png?size=400" width="120px" alt="Murilo Belizário"/>
+        <br/>
+        <strong>Murilo Belizário</strong>
+      </a>
+      <br/>
+      HTML
+    </td>
+    <td align="center">
+      <a href="https://github.com/MiguelStack">
+        <img src="https://github.com/MiguelStack.png?size=400" width="120px" alt="Miguel Ávila"/>
+        <br/>
+        <strong>Miguel Ávila</strong>
+      </a>
+      <br/>
+      CSS
+    </td>
+    <td align="center">
+      <a href="https://github.com/WilsonStack">
+        <img src="https://github.com/WilsonStack.png?size=400" width="120px" alt="Wilson"/>
+        <br/>
+        <strong>Wilson</strong>
+      </a>
+      <br/>
+      Organização
+    </td>
+    <td align="center">
+      <a href="https://github.com/CaioStack">
+        <img src="https://github.com/CaioStack.png?size=400" width="120px" alt="Caio Salgado"/>
+        <br/>
+        <strong>Caio Salgado</strong>
+      </a>
+      <br/>
+      JavaScript
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Tecnologias
 
